@@ -4,7 +4,6 @@
 //
 //  Created by Süeda Tufan on 08.11.26.
 //
-
 import SwiftUI
 
 struct AnimationView: View {
@@ -13,6 +12,7 @@ struct AnimationView: View {
     @State private var changeOpacity = false
     
     var body: some View {
+        
         HStack(alignment: .center, spacing: 20){
             Circle().fill(.red)
                 .frame(width: 100, height: 100)
@@ -40,10 +40,9 @@ struct AnimationView: View {
                         .repeatForever(autoreverses:true)){
                             changeOpacity = true
                         }
-                }
-        }
-    }
-    
+                 }
+           }
+      }
 }
 
 #Preview {
