@@ -23,14 +23,12 @@ class AnimationViewController: UIViewController {
     private func setupExampleLayer() {
 
         let exampleLayer = CALayer()
-
         exampleLayer.frame = CGRect(
             x: 30,
             y: 200,
             width: 100,
             height: 100
         )
-
         exampleLayer.backgroundColor =
             UIColor.systemRed.cgColor
 
@@ -41,10 +39,8 @@ class AnimationViewController: UIViewController {
         applyAnimation(to: exampleLayer)
     }
 
-    
     private func applyAnimation(to layer: CALayer) {
         // To move the position
-       
         let positionAnimation = CABasicAnimation(keyPath: "position")
         positionAnimation.fromValue = CGPoint(x: 80, y: 200)
         positionAnimation.toValue = CGPoint(x: 80, y: 850)
@@ -116,6 +112,4 @@ class AnimationViewController: UIViewController {
         greenCircle.add(opacityAnimation, forKey: "opacity")
         
     }
-    
-    
 }
