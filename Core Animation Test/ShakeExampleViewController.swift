@@ -63,7 +63,6 @@ class ShakeExampleViewController: UIViewController {
         animation.duration = 0.4
         
         animation.isAdditive = true
-        //animation.repeatCount = .infinity
         passwordField.layer.add(animation, forKey: "shake")
     }
 

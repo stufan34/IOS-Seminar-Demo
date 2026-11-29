@@ -4,8 +4,9 @@ struct ContentView: View {
     var body: some View {
         //AnimationRepresentable()
         //ShakeExampleRepresentable()
-        ExplicitRepresentable()
-        ImplicitRepresentable()
+        //ExplicitRepresentable()
+        //ImplicitRepresentable()
+        PathRepresentable()
             .ignoresSafeArea()
     }
 }
