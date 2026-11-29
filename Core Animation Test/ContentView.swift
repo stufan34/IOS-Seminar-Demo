@@ -6,7 +6,8 @@ struct ContentView: View {
         //ShakeExampleRepresentable()
         //ExplicitRepresentable()
         //ImplicitRepresentable()
-        PathRepresentable()
+        //PathRepresentable()
+        PathandshapeRepresentable()
             .ignoresSafeArea()
     }
 }
