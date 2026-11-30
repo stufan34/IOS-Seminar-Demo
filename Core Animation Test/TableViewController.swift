@@ -7,7 +7,7 @@
 
 // Source: jrasmusson on 2021-01-17.
 
-/*
+
 import UIKit
 
 class TableViewController: UITableViewController {
@@ -23,9 +23,13 @@ class TableViewController: UITableViewController {
     }
     
     let viewControllers = [
-        TableItem("Circles", AnimationView()),
-        TableItem("Example 2", AnimationView()),
-        TableItem("Example 3", AnimationView()),
+        TableItem("Circles", AnimationViewController()),
+        TableItem("Expilicit", ExplicitViewController()),
+        TableItem("Implicit", ImplicitViewController()),
+        TableItem("Path", PathViewController()),
+        TableItem("Path and Shape", PathandshapeViewController()),
+        TableItem("Keyframe", ShakeExampleViewController()),
+        
         
     ]
     
@@ -58,4 +62,4 @@ class TableViewController: UITableViewController {
         navigationController?.pushViewController(viewControllers[indexPath.row].viewController, animated: true)
     }
 }
-*/
+

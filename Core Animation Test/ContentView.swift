@@ -7,7 +7,8 @@ struct ContentView: View {
         //ExplicitRepresentable()
         //ImplicitRepresentable()
         //PathRepresentable()
-        PathandshapeRepresentable()
+        //PathandshapeRepresentable()
+        TableViewControllerRepresentable()
             .ignoresSafeArea()
     }
 }
