@@ -8,7 +8,8 @@ struct ContentView: View {
         //ImplicitView()
           //.ignoresSafeArea()
         //SpeakerComparisonView()
-        StoredAndDisplayedOpacityView()
+        //StoredAndDisplayedOpacityView()
+        PerspectiveOrbitDemo()
     }
 }
 
