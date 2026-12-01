@@ -1,5 +1,5 @@
 //
-//  ExplicitRepresentable.swift
+//  ImplicitView.swift
 //  Core Animation Test
 //
 //  Created by Süeda Tufan on 28.11.26.
@@ -7,18 +7,18 @@
 import SwiftUI
 import UIKit
 
-struct ExplicitRepresentable:
+struct ImplicitView:
     UIViewControllerRepresentable {
 
     func makeUIViewController(
         context: Context
-    ) -> ExplicitViewController {
+    ) -> ImplicitViewController {
 
-        return ExplicitViewController()
+        return ImplicitViewController()
     }
 
     func updateUIViewController(
-        _ uiViewController: ExplicitViewController,
+        _ uiViewController: ImplicitViewController,
         context: Context
     ) {
         

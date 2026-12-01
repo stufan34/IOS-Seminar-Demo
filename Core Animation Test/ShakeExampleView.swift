@@ -1,5 +1,5 @@
 //
-//  ShakeExampleRepresentable.swift
+//  ShakeExampleView.swift
 //  Core Animation Test
 //
 //  Created by Süeda Tufan on 14.11.26.
@@ -8,7 +8,7 @@
 import SwiftUI
 import UIKit
 
-struct ShakeExampleRepresentable:
+struct ShakeExampleView:
     UIViewControllerRepresentable {
 
     func makeUIViewController(

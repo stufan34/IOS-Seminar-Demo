@@ -33,12 +33,12 @@ class ImplicitViewController: UIViewController {
         view.layer.addSublayer(square)
 
         // Wait until the view is displayed
-        DispatchQueue.main.asyncAfter(deadline: .now() + 10) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
 
             CATransaction.begin()
-            CATransaction.setAnimationDuration(10.0)
+            CATransaction.setAnimationDuration(5.0)
 
-            // Pure implicit animation
+            //Pure implicit animation
             square.opacity = 0.0
 
             CATransaction.commit()

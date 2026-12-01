@@ -1,25 +1,24 @@
 //
-//  AnimationRepresentable.swift
+//  ExplicitView.swift
 //  Core Animation Test
 //
-//  Created by Süeda Tufan on 21.11.26.
+//  Created by Süeda Tufan on 28.11.26.
 //
-
 import SwiftUI
 import UIKit
 
-struct AnimationRepresentable:
+struct ExplicitView:
     UIViewControllerRepresentable {
 
     func makeUIViewController(
         context: Context
-    ) -> AnimationViewController {
+    ) -> ExplicitViewController {
 
-        return AnimationViewController()
+        return ExplicitViewController()
     }
 
     func updateUIViewController(
-        _ uiViewController: AnimationViewController,
+        _ uiViewController: ExplicitViewController,
         context: Context
     ) {
         

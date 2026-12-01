@@ -2,11 +2,13 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        //AnimationRepresentable()
-        //ShakeExampleRepresentable()
-        //ExplicitRepresentable()
-        ImplicitRepresentable()
-            .ignoresSafeArea()
+        //AnimationView()
+        //ShakeExampleView()
+        //ExplicitView()
+        //ImplicitView()
+          //.ignoresSafeArea()
+        //SpeakerComparisonView()
+        StoredAndDisplayedOpacityView()
     }
 }
 

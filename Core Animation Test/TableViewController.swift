@@ -23,9 +23,9 @@ class TableViewController: UITableViewController {
     }
     
     let viewControllers = [
-        TableItem("Circles", AnimationView()),
-        TableItem("Example 2", AnimationView()),
-        TableItem("Example 3", AnimationView()),
+        TableItem("Circles", SwiftUICirclesView()),
+        TableItem("Example 2", SwiftUICirclesView()),
+        TableItem("Example 3", SwiftUICirclesView()),
         
     ]
     
