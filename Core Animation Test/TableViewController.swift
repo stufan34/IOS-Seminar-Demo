@@ -16,6 +16,11 @@ class TableViewController: UITableViewController {
         let title: String
         let viewController: UIViewController
         
+        enum Content {
+                case viewController(UIViewController)
+                case view(UIView)
+            }
+        
         init(_ title: String, _ viewController: UIViewController) {
             self.title = title
             self.viewController = viewController
@@ -29,8 +34,6 @@ class TableViewController: UITableViewController {
         TableItem("Path", PathViewController()),
         TableItem("Path and Shape", PathandshapeViewController()),
         TableItem("Keyframe", ShakeExampleViewController()),
-        
-        
     ]
     
     let cellId = "cellId"
